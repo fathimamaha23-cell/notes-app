@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background: #1e1e2f;
+}
+
+.title {
+  font-size: 50px;
+  text-align: center;
+  color: #00c3ff;
+  font-family: cursive;
+  margin-bottom: 30px;
+
+  animation: float 2s ease-in-out infinite;
+
+  text-shadow: 0 0 10px rgba(25, 109, 126, 0.777);
+}
+.input-box {
+  padding: 10px;
+  width: 300px;
+  margin-right: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.add-btn {
+  margin-left: 10px;
+  padding: 15px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #aadbdf;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.note-card {
+  padding: 10px;
+  margin-top: 10px;
+  width: 300px;
+  background: #fff8a6;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #000000;
+}
+
+.edit-input {
+  padding: 5px;
+  width: 180px;
+}
+.save-btn {
+  padding: 5px 8px;
+  border: none;
+  border-radius: 10px;
+  background: #4CAF50; /* green */
+  color: white;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  padding: 5px 8px;
+  border: none;
+  border-radius: 10px;
+  background: #ff6b6b; /* red */
+  color: white;
+  cursor: pointer;
+}
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
